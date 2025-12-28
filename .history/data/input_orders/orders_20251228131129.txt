@@ -1,0 +1,10 @@
+order_id,customer_id,amount,currency,status,created_at,error_reason
+717,102,50,USD,DONE,2025-11-13,"order_id is duplicated, status must be one of ['CANCELLED', 'NEW', 'PAID']"
+888,100,1,USD,NEW,2026-02-02,created_at is a future date
+oid,,8,EUR,CANCELLED,2025-11-16,customer_id is empty
+717,102,50,USD,DONE,2025-11-13,"order_id is duplicated, status must be one of ['CANCELLED', 'NEW', 'PAID']"
+990,0,50,USD,DONE,2025-11-14,"status must be one of ['CANCELLED', 'NEW', 'PAID']"
+717,102,50,USD,DONE,2025-11-15,"order_id is duplicated, status must be one of ['CANCELLED', 'NEW', 'PAID']"
+720,102,9,USD,DONE,2025-11-16,"status must be one of ['CANCELLED', 'NEW', 'PAID']"
+155555555,102,50,USD,DONE,2025-11-17,"status must be one of ['CANCELLED', 'NEW', 'PAID']"
+
