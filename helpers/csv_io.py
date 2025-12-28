@@ -32,9 +32,7 @@ def read_orders_csv(path: Path) -> Tuple[List[Dict[str, str]], List[str]]:
 
         rows = []
         for row in reader:
-            if all((v is None or not str(v).strip()) for v in row.values()):
-                continue
-
+            
             normalized = {k.strip(): (v or "") for k, v in row.items()}
             rows.append(normalized)
 
